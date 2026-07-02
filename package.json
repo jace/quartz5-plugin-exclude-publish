@@ -1,0 +1,51 @@
+{
+  "name": "@jackerhack/quartz5-plugin-exclude-publish",
+  "version": "1.0.0",
+  "description": "Quartz v5 filter that excludes a page when its frontmatter has `publish: false`. The opt-out mirror of Quartz's opt-in explicit-publish.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kiran Jonnalagadda",
+  "homepage": "https://github.com/jace/quartz5-plugin-exclude-publish#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jace/quartz5-plugin-exclude-publish.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jace/quartz5-plugin-exclude-publish/issues"
+  },
+  "keywords": [
+    "quartz",
+    "quartz-plugin",
+    "quartz-community",
+    "publish",
+    "filter",
+    "obsidian"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "quartz": {
+    "name": "exclude-publish",
+    "displayName": "Exclude Publish",
+    "category": "filter",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "requiresInstall": false,
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true
+  }
+}
